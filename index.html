@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Werder Torrrrrr!</title>
+        <meta charset="UTF-8">
+        
+    </head>
+    <body>
+        <h1 class="m-b">Werder hat ein Tor geschossen</h1>
+
+        <div class="m-b">
+            <audio controls>
+                <source src="./assets/500miles.mp3#t=00:01:34" type="audio/mpeg">
+                Der Browser unterstützt nicht das Audio Element.
+            </audio>
+        </div>
+        
+        <div class="img-container m-b">
+            <img src="./assets/svw_logo_bildmarke_4c.svg" class="centered" width="60%">
+            <div class="img-overlay">
+                <img src="./assets/confetti.gif" width="100%" class="fill"/>
+            </div>
+        </div>
+
+        <div class="flex-container">
+            <div class="flex-row-element">
+                <p>Hier ein Tor Schnaps:</p>
+            </div>
+
+            <div class="flex-row-element">
+                <img src="./assets/schnaps.jpg" alt="werder logo" width="80%" />
+            </div>
+        </div>
+
+    </body>
+
+    <style>
+        @font-face {
+            font-family: cervoNeue;
+            src: url(./assets/fonts/Fontspring-DEMO-cervoneue-mediumneue.otf);
+        }
+
+        @font-face {
+            font-family: cervoNeue;
+            src: url(./assets/fonts/Fontspring-DEMO-cervoneue-boldneue.otf);
+            font-weight: bold;
+        }
+
+        :root{
+            --primary-bg-color: #003225;
+            --primary-color: #ffffff;
+        }
+
+        body{
+            text-align: center;
+            font-family: cervoNeue;
+            background-color: var(--primary-bg-color);
+            color: var(--primary-color);
+        }
+
+        h1{
+            font-size: 45px;
+            font-weight: bold;
+        }
+        p{
+            font-size: 18pt;
+        }
+
+        .m-b{
+            margin-bottom: 30px;
+        }
+
+        .img-container{
+            margin-right: auto;
+            margin-left: auto;
+            position: relative;
+            width: 80%;
+            overflow: hidden;
+            background-color: #ffffff;
+        }
+
+        .centered{
+            position: relative;
+            top: 100%;
+            margin-top: 5%;
+            margin-bottom: 5%;
+        }
+
+        .img-overlay{
+            position: absolute;
+            top: 0;
+        }
+
+        .fill{
+            object-fit: cover;
+        }
+
+        .flex-container{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .flex-row-element{
+            width: fit-content;
+        }
+
+        audio{
+            background-color: var(--primary-color);
+        }
+
+    </style>
+</html>
